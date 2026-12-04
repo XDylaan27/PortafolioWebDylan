@@ -17,17 +17,6 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    slug: 'conversor-mp3',
-    title: 'Conversor a MP3',
-    category: 'tool',
-    summary: 'Extrae el audio de tus videos en el navegador, gratis y sin anuncios.',
-    description: 'Convierte archivos de video a MP3 con FFmpeg y tres opciones de calidad. Incluye una guía para exportar tus propios videos desde YouTube Studio.',
-    year: '2026',
-    status: 'live',
-    tags: ['FFmpeg', 'WebAssembly', 'MP3'],
-    featured: false,
-  },
-  {
     slug: 'cuenta-clara',
     title: 'Cuenta Clara',
     category: 'web-app',
