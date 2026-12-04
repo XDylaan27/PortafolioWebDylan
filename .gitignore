@@ -36,3 +36,5 @@ supabase/.temp/
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+/public/conversor-mp3-worker/
